@@ -1,5 +1,7 @@
-https://www.uber.com/?exp=hp-c
+# Terminology
+- Keyword
 
-http://www.tappcar.com/
-
-http://beebom.com/apps-like-uber/
+## Links of applications similar to Uber
+>https://www.uber.com/?exp=hp-c <br>
+>http://www.tappcar.com/ <br>
+>http://beebom.com/apps-like-uber/
