@@ -1,4 +1,11 @@
 # Terminology
+
+User: Either a rider of a driver, each with their own user profile.
+
+Rider: Someone requesting rides from drivers.
+
+Driver: Someone providing rides to riders. 
+
 User Profile: Contains the username, name, email and phone number of a user.
 
 Trip: The act of a driver transporting a rider to the established start and end locations.
