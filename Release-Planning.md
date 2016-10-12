@@ -1,13 +1,10 @@
-## Half-Way Prototypes
-***
-
-October 17 - October 24<br>
+## October 17 - October 24<br>
 * **Part 3 Due - October 24**<br>
 - By October 18: Rough draft of UML<br>
 - What we get from Test Cases can be part of UML<br>
 - Implement MVC (included in UML)<br>
 
-October 24 - October 31<br>
+## October 24 - October 31<br>
 * **US 03.01.01**
 As a user, I want a profile with a unique username and my contact information.
 * **US 01.02.01**
@@ -22,7 +19,7 @@ As a rider, I want to confirm a driver's acceptance. This allows us to choose fr
 As a driver, I want to see if my acceptance was accepted.
 <br>
 
-October 31 - November 7<br>
+## October 31 - November 7<br>
 * **US 01.01.01**
 As a rider, I want to request rides between two locations.
 * **US 01.03.01**
@@ -41,33 +38,11 @@ As a driver, I want to be notified if my ride offer was accepted.
 As a rider, I want to specify a start and end geo locations on a map for a request.
 <br>
 
-November 7 - November 14<br>
+##November 7 - November 14<br>
 * **Part 4 Due - November 14** <br>
+- Catch up on loose-ends of tasks.
 
-November 14 - November 21<br>
-
-November 21 - November 28<br>
-* **Part 5 Due - November 28** <br>
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Final Prototype
-***
-
-
+## November 14 - November 21<br>
 * **US 02.01.01**
 As a rider or driver, I want to see the status of a request that I am involved in
 * **US 03.02.01**
@@ -78,6 +53,11 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 As a driver, I want to browse and search for open requests by geo-location.
 * **US 04.02.01**
 As a driver, I want to browse and search for open requests by keyword.
+* US **10.02.01 (added 2016-02-29)**
+As a driver, I want to view start and end geo locations on a map for a request.
+
+## November 21 - November 28<br>
+* **Part 5 Due - November 28** <br>
 * **US 08.01.01**
 As an driver, I want to see requests that I already accepted while offline.
 * **US 08.02.01**
@@ -86,5 +66,3 @@ As a rider, I want to see requests that I have made while offline.
 As a rider, I want to make requests that will be sent once I get connectivity again.
 * **US 08.04.01**
 As a driver, I want to accept requests that will be sent once I get connectivity again.
-* US **10.02.01 (added 2016-02-29)**
-As a driver, I want to view start and end geo locations on a map for a request.
