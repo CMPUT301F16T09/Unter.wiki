@@ -20,6 +20,8 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 * **US 05.03.01**
 As a driver, I want to see if my acceptance was accepted.
+<br>
+
 October 31 - November 7<br>
 * **US 01.01.01**
 As a rider, I want to request rides between two locations.
@@ -37,6 +39,8 @@ As a driver, I want to view a list of things I have accepted that are pending, e
 As a driver, I want to be notified if my ride offer was accepted.
 * **US 10.01.01**
 As a rider, I want to specify a start and end geo locations on a map for a request.
+<br>
+
 November 7 - November 14<br>
 * **Part 4 Due - November 14** <br>
 
