@@ -1,5 +1,5 @@
 ## October 17 - October 24<br>
-* **Part 3 Due - October 24**<br>
+### | **Part 3 Due - October 24**<br>
 - By October 18: Rough draft of UML<br>
 - What we get from Test Cases can be part of UML<br>
 - Implement MVC (included in UML)<br>
@@ -39,7 +39,8 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 <br>
 
 ##November 7 - November 14<br>
-* **Part 4 Due - November 14** <br>
+### | **Part 4 Due - November 14** <br>
+#### Reading Week November 7 - 11
 - Catch up on loose-ends of tasks.
 
 ## November 14 - November 21<br>
@@ -57,7 +58,7 @@ As a driver, I want to browse and search for open requests by keyword.
 As a driver, I want to view start and end geo locations on a map for a request.
 
 ## November 21 - November 28<br>
-* **Part 5 Due - November 28** <br>
+### **Part 5 Due - November 28** <br>
 * **US 08.01.01**
 As an driver, I want to see requests that I already accepted while offline.
 * **US 08.02.01**
