@@ -65,6 +65,3 @@
 <p> Ride Offer Details UI. </p>
 <p> This screen shows the status of a Driver's Ride Offer.</p>
 <p> It contains the start and end locations on a map, as well as the rider name, estimated fare, and the current status of the offer. </p>
-
-<img src=http://imgur.com/cD5dFI3.png height=500px></img><br>
-<p> My Ride Offer Details UI. </p>
