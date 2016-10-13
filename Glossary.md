@@ -52,22 +52,21 @@ Fulfilling a request: After a driver is chosen, they must head out and meet the 
 
 Call Dibs : In the scenario where a Driver making multiple requests, the first rider to accept the Ride Offer has 'called dibs' on this driver and the driver will fulfill the ride request. This driver will no longer be available to be chosen in the other ride offers they have made. 
 
+KeyWord: any arbitrary word the driver wants to search for in a list of requests 
 
-KeyWord:
+Geolocation: location on the map 
 
-Geolocation:
+Payment: Rider pays driver after the trip has been completed
 
-Payment:
+Notification: Users are notified when there request/offer has been accepted
 
-Nofication: 
+Offline Activity: requesting and offering rides while the user is offline
 
-Offline Activity: 
-
-Online Activity: 
+Online Activity: requesting and offering rides while the user is online
 
 Inconsistent Data: When Offline Activity is being pushed to the system but cannot be completed because the previous data has changed since the user was last online.
 
-## Links of applications similar to Uber
+## Links of applications similar to Unter
 >https://www.uber.com/?exp=hp-c <br>
 >http://www.tappcar.com/ <br>
 >http://beebom.com/apps-like-uber/
