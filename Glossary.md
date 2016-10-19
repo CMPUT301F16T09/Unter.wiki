@@ -28,7 +28,7 @@ Ride Offer: Driver Only action in response to Ride Requests to show that the Dri
 
 My Offers: A list of Offers made by a Driver whom can view the details of their offers at any time.
 
-Status:
+Status:  
 	"Pending Driver Offers" : Rider has set up a request but no drivers have offered them a ride
 
 	"Awaiting Approval" : Driver has sent out a ride offer to a specific ride request but the rider has not chosen them as the desired driver yet. This status is only visible to the driver.
