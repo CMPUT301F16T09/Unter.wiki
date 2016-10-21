@@ -5,12 +5,12 @@
 - Implement MVC (included in UML)<br>
 
 ## October 24 - October 31<br>
+* **US 01.01.01**
+As a rider, I want to request rides between two locations.
 * **US 03.01.01**
 As a user, I want a profile with a unique username and my contact information.
 * **US 01.02.01**
 As a rider, I want to see current requests I have open.
-* **US 01.04.01**
-As a rider, I want to cancel requests.
 * **US 01.05.01**
 As a rider, I want to be able to phone or email the driver who accepted a request.
 * **US 01.08.01**
@@ -20,8 +20,8 @@ As a driver, I want to see if my acceptance was accepted.
 <br>
 
 ## October 31 - November 7<br>
-* **US 01.01.01**
-As a rider, I want to request rides between two locations.
+* **US 01.04.01**
+As a rider, I want to cancel requests.
 * **US 01.03.01**
 As a rider, I want to be notified if my request is accepted.
 * **US 01.06.01**
