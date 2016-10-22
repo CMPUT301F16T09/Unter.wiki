@@ -60,9 +60,12 @@ Payment: Rider pays driver after the trip has been completed
 
 Notification: Users are notified when there request/offer has been accepted
 
-Offline Activity: requesting and offering rides while the user is offline
+Offline Activity: requesting and offering rides while the user is offline. 
+                  Drivers will be able to see MyOffers and see an outdated, offline copy of "Provide a Ride" which they can give offers while offline.
+                  Riders will be able to see MyRequests and make new ride requests, while offline. These requests should show up in MyRequests with the status "offline" to indicate that the locations aren't validated yet.
+             
 
-Online Activity: requesting and offering rides while the user is online
+Online Activity: requesting and offering rides while the user is online. 
 
 Inconsistent Data: When Offline Activity is being pushed to the system but cannot be completed because the previous data has changed since the user was last online.
 
