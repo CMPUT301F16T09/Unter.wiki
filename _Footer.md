@@ -1,4 +1,1 @@
-PURPLE - Data
-GREEN - Controllers 
-BLUE - Activities/Views
-RED - Models 
+PURPLE - Data   GREEN - Controllers    BLUE - Activities/Views   RED - Models 
