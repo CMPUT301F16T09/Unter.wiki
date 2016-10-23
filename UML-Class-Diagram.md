@@ -1,1 +1,1 @@
-<center><img src=blob:http://imgur.com/e3b4fec2-2080-4dd1-abed-a04c9c863f1b height=1000></img></center>
+<center><img src=http://i.imgur.com/CbVDjJe.png height=1000></img></center>
