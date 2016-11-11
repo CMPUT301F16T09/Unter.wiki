@@ -9,8 +9,8 @@
 As a rider, I want to request rides between two locations.
 * ~~**US 01.02.01**
 As a rider, I want to see current requests I have open.~~
-* **US 01.05.01**
-As a rider, I want to be able to phone or email the driver who accepted a request.
+* ~~**US 01.05.01**
+As a rider, I want to be able to phone or email the driver who accepted a request.~~
 * **US 01.06.01**
 As a rider, I want an estimate of a fair fare to offer to drivers.
 * **US 01.08.01**
