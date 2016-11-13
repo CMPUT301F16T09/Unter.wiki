@@ -26,8 +26,8 @@ As a driver, I want to see if my acceptance was accepted.
 As a rider, I want to be notified if my request is accepted.
 * ~~**US 01.04.01**
 As a rider, I want to cancel requests.~~
-* **US 01.07.01**
-As a rider, I want to confirm the completion of a request and enable payment.
+* ~~**US 01.07.01**
+As a rider, I want to confirm the completion of a request and enable payment.~~ (Mostly Done)
 * ~~**US 05.01.01**
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.~~
 * ~~**US 05.02.01**
