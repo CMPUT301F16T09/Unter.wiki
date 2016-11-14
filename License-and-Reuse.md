@@ -9,3 +9,8 @@ Unless required by applicable law or agreed to in writing, software distributed 
 
 <b>CMPUT 301 - LonelyTwitter - </b>
 Portions of code sourced and inspired by LonelyTwitter
+
+<b>CMPUT 301 - OSMDroid - </b>
+All map related code sourced from CMPUT 301 F16 Lab 8 and the repository if from: https://github.com/MKergall/osmbonuspack
+
+<b>Finding Locations - </b> Answered by Misha Bhardwaj on http://stackoverflow.com/questions/13576470/converting-an-address-into-geopoint
