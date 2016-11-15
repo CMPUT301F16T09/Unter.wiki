@@ -17,8 +17,8 @@ As a rider, I want an estimate of a fair fare to offer to drivers.~~
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.~~
 * ~~**US 03.01.01**
 As a user, I want a profile with a unique username and my contact information.~~
-* ~**US 05.03.01**
-As a driver, I want to see if my acceptance was accepted.
+* ~~**US 05.03.01**
+As a driver, I want to see if my acceptance was accepted.~~
 <br>
 
 ## October 31 - November 7<br>
