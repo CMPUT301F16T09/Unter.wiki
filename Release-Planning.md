@@ -60,6 +60,7 @@ As a driver, I want to browse and search for open requests by keyword.
 * ~~**US 10.02.01 (added 2016-02-29)**
 As a driver, I want to view start and end geo locations on a map for a request.~~
 
+
 ## November 21 - November 28<br>
 ### **Part 5 Due - November 28** <br>
 * ~**US 08.01.01**
@@ -72,9 +73,5 @@ As a rider, I want to make requests that will be sent once I get connectivity ag
 As a driver, I want to accept requests that will be sent once I get connectivity again.
 * ~~**US 04.04.01 (added 2016-11-14)**
 As a driver, I should be able to see the addresses of the requests.~~
-* **US 03.04.01 (added 2016-11-14)**
-As a driver, in my profile I can provide details about the vehicle I drive.
-* **US 04.03.01 (added 2016-11-14)**
-As a driver, I should be able filter request searches by price per KM and price. 
 * **US 04.05.01 (added 2016-11-14)**
 As a driver, I should be able to search by address or nearby an address
