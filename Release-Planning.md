@@ -36,9 +36,6 @@ As a driver, I want to view a list of things I have accepted that are pending, e
 As a driver, I want to be notified if my ride offer was accepted.
 * **US 10.01.01**
 As a rider, I want to specify a start and end geo locations on a map for a request.
-* **US 1.09.01 (added 2016-11-14)**
-As a rider, I should see a description of the driver's vehicle
-
 <br>
 
 ##November 7 - November 14<br>
@@ -59,6 +56,12 @@ As a driver, I want to browse and search for open requests by geo-location.
 As a driver, I want to browse and search for open requests by keyword.
 * ~~**US 10.02.01 (added 2016-02-29)**
 As a driver, I want to view start and end geo locations on a map for a request.~~
+* **US 1.09.01 (added 2016-11-14)**
+As a rider, I should see a description of the driver's vehicle
+* **US 03.04.01 (added 2016-11-14)**
+As a driver, in my profile I can provide details about the vehicle I drive.
+* **US 04.03.01 (added 2016-11-14)**
+As a driver, I should be able filter request searches by price per KM and price
 
 
 ## November 21 - November 28<br>
