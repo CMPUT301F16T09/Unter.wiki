@@ -12,7 +12,7 @@ As a rider, I want to see current requests I have open.~~
 * ~~**US 01.05.01**
 As a rider, I want to be able to phone or email the driver who accepted a request.~~
 * ~**US 01.06.01**
-As a rider, I want an estimate of a fair fare to offer to drivers.
+As a rider, I want an estimate of a fair fare to offer to drivers.~~
 * ~~**US 01.08.01**
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.~~
 * ~~**US 03.01.01**
