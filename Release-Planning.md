@@ -54,8 +54,8 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 As a driver, I want to browse and search for open requests by geo-location.
 * **US 04.02.01**
 As a driver, I want to browse and search for open requests by keyword.
-* ~**US 10.02.01 (added 2016-02-29)**
-As a driver, I want to view start and end geo locations on a map for a request.
+* ~~**US 10.02.01 (added 2016-02-29)**
+As a driver, I want to view start and end geo locations on a map for a request.~~
 
 ## November 21 - November 28<br>
 ### **Part 5 Due - November 28** <br>
