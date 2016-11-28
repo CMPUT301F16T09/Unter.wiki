@@ -76,5 +76,5 @@ As a rider, I want to make requests that will be sent once I get connectivity ag
 As a driver, I want to accept requests that will be sent once I get connectivity again.~~
 * ~~**US 04.04.01 (added 2016-11-14)**
 As a driver, I should be able to see the addresses of the requests.~~
-* ~~**US 04.05.01 (added 2016-11-14)**
-As a driver, I should be able to search by address or nearby an address~
+* **US 04.05.01 (added 2016-11-14)**
+As a driver, I should be able to search by address or nearby an address
