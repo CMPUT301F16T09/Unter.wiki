@@ -61,7 +61,7 @@ As a rider, I should see a description of the driver's vehicle.~~
 * ~~**US 03.04.01 (added 2016-11-14)**
 As a driver, in my profile I can provide details about the vehicle I drive.~~
 * ~~**US 04.03.01 (added 2016-11-14)**
-As a driver, I should be able filter request searches by price per KM and price
+As a driver, I should be able filter request searches by price per KM and price~~
 
 
 ## November 21 - November 28<br>
@@ -77,4 +77,4 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 * ~~**US 04.04.01 (added 2016-11-14)**
 As a driver, I should be able to see the addresses of the requests.~~
 * ~~**US 04.05.01 (added 2016-11-14)**
-As a driver, I should be able to search by address or nearby an address
+As a driver, I should be able to search by address or nearby an address~~
