@@ -78,3 +78,23 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 As a driver, I should be able to see the addresses of the requests.~~
 * ~~**US 04.05.01 (added 2016-11-14)**
 As a driver, I should be able to search by address or nearby an address~~
+
+## November 28 - December 5<br>
+* **US 01.10.01**
+As a rider, I want to see some summary rating of the drivers who accepted my offers.
+* **US 01.11.01**
+As a rider, I want to rate a driver for his/her service (1-5).
+* **US 01.12.01**
+As a rider, I want to be notified if my request was accepted while I am not on the app.
+* **US 06.01.01**
+As a rider, I want to be able to pay for a request with my credit card.
+
+## December 5 - December 12<br>
+* **US 05.05.01**
+As a driver, I want to warned that an offered fare is unprofitable.
+* **US 01.13.01**
+As a rider, I want to see a history of my completed requests.
+* **US 03.05.01**
+As a user, I want to have a profile picture.
+* **US 08.05.01**
+As a user, I want to be able to see drawn routes while offline.
