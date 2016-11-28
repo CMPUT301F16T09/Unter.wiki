@@ -22,8 +22,8 @@ As a driver, I want to see if my acceptance was accepted.~~
 <br>
 
 ## October 31 - November 7<br>
-* **US 01.03.01**
-As a rider, I want to be notified if my request is accepted.
+* ~~**US 01.03.01**
+As a rider, I want to be notified if my request is accepted.~~
 * ~~**US 01.04.01**
 As a rider, I want to cancel requests.~~
 * ~~**US 01.07.01**
@@ -32,10 +32,10 @@ As a rider, I want to confirm the completion of a request and enable payment.~~ 
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.~~
 * ~~**US 05.02.01**
 As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.~~
-* **US 05.04.01**
-As a driver, I want to be notified if my ride offer was accepted.
-* **US 10.01.01**
-As a rider, I want to specify a start and end geo locations on a map for a request.
+* ~~**US 05.04.01**
+As a driver, I want to be notified if my ride offer was accepted.~~
+* ~~**US 10.01.01**
+As a rider, I want to specify a start and end geo locations on a map for a request.~~
 <br>
 
 ##November 7 - November 14<br>
@@ -50,31 +50,31 @@ As a rider or driver, I want to see the status of a request that I am involved i
 As a user, I want to edit the contact information in my profile.~~
 * ~~**US 03.03.01**
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.~~
-* **US 04.01.01**
-As a driver, I want to browse and search for open requests by geo-location.
-* **US 04.02.01**
-As a driver, I want to browse and search for open requests by keyword.
+* ~~**US 04.01.01**
+As a driver, I want to browse and search for open requests by geo-location.~~
+* ~~**US 04.02.01**
+As a driver, I want to browse and search for open requests by keyword.~~
 * ~~**US 10.02.01 (added 2016-02-29)**
 As a driver, I want to view start and end geo locations on a map for a request.~~
-* **US 1.09.01 (added 2016-11-14)**
-As a rider, I should see a description of the driver's vehicle
-* **US 03.04.01 (added 2016-11-14)**
-As a driver, in my profile I can provide details about the vehicle I drive.
+* ~~**US 1.09.01 (added 2016-11-14)**
+As a rider, I should see a description of the driver's vehicle.~~
+* ~~**US 03.04.01 (added 2016-11-14)**
+As a driver, in my profile I can provide details about the vehicle I drive.~~
 * **US 04.03.01 (added 2016-11-14)**
 As a driver, I should be able filter request searches by price per KM and price
 
 
 ## November 21 - November 28<br>
 ### **Part 5 Due - November 28** <br>
-* ~**US 08.01.01**
-As an driver, I want to see requests that I already accepted while offline.
-* **US 08.02.01**
-As a rider, I want to see requests that I have made while offline.
-* **US 08.03.01**
-As a rider, I want to make requests that will be sent once I get connectivity again.
-* **US 08.04.01**
-As a driver, I want to accept requests that will be sent once I get connectivity again.
+* ~~**US 08.01.01**
+As an driver, I want to see requests that I already accepted while offline.~~
+* ~~**US 08.02.01**
+As a rider, I want to see requests that I have made while offline.~~
+* ~~**US 08.03.01**
+As a rider, I want to make requests that will be sent once I get connectivity again.~~
+* ~~**US 08.04.01**
+As a driver, I want to accept requests that will be sent once I get connectivity again.~~
 * ~~**US 04.04.01 (added 2016-11-14)**
 As a driver, I should be able to see the addresses of the requests.~~
-* **US 04.05.01 (added 2016-11-14)**
-As a driver, I should be able to search by address or nearby an address
+* ~~**US 04.05.01 (added 2016-11-14)**
+As a driver, I should be able to search by address or nearby an address~
