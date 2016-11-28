@@ -1,8 +1,8 @@
-<center><img src=http://imgur.com/e2uvivy height=500px></center></img><br>
+<center><img src=http://imgur.com/e2uvivy.png height=500px></center></img><br>
 <p><b> Main Login UI. </b></p>
 <p> Users will enter their username and password to login, or create a new account. </p>
 
-<img src=http://imgur.com/3HnWaVC height=500px></img><br>
+<img src=http://imgur.com/3HnWaVC.png height=500px></img><br>
 <p><b> Create a New User UI.</b></p>
 <p> The user will input their Username, Name, Phone Number, E-mail Address and Password to create their new account. </p>
 
